@@ -32,15 +32,15 @@ struct ContentView: View {
                         presentingDevTools = true
                     } label: {
                         Image(systemName: "chevron.left.forwardslash.chevron.right")
-                            .font(.subheadline.weight(.semibold))
+                            .font(.caption2.weight(.semibold))
                             .foregroundColor(.primary)
-                            .frame(width: 44, height: 44)
+                            .frame(width: 32, height: 32)
                             .background(.ultraThinMaterial, in: Circle())
                             .overlay(
                                 Circle()
                                     .strokeBorder(Color.primary.opacity(0.15), lineWidth: 0.5)
                             )
-                            .shadow(color: .black.opacity(0.2), radius: 6, x: 0, y: 3)
+                            .shadow(color: .black.opacity(0.2), radius: 4, x: 0, y: 2)
                     }
                     .accessibilityLabel("Developer Tools")
                 }
@@ -51,15 +51,15 @@ struct ContentView: View {
                     presentingURLEditor = true
                 } label: {
                     Image(systemName: "safari")
-                        .font(.title3.weight(.semibold))
+                        .font(.caption.weight(.semibold))
                         .foregroundColor(.primary)
-                        .frame(width: 44, height: 44)
+                        .frame(width: 32, height: 32)
                         .background(.ultraThinMaterial, in: Circle())
                         .overlay(
                             Circle()
                                 .strokeBorder(Color.primary.opacity(0.15), lineWidth: 0.5)
                         )
-                        .shadow(color: .black.opacity(0.2), radius: 6, x: 0, y: 3)
+                        .shadow(color: .black.opacity(0.2), radius: 4, x: 0, y: 2)
                 }
                 .accessibilityLabel("Change URL")
             }
