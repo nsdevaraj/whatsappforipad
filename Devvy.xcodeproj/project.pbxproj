@@ -15,8 +15,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		84D67F71285B3199004DC035 /* Devvy.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Devvy.entitlements"; sourceTree = "<group>"; };
-		FE31A9CC283E2AAA00E7D4B3 /* Devvy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Devvy.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		84D67F71285B3199004DC035 /* Devvy.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Devvy.entitlements; sourceTree = "<group>"; };
+		FE31A9CC283E2AAA00E7D4B3 /* Devvy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Devvy.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		FE31A9CF283E2AAA00E7D4B3 /* DevvyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevvyApp.swift; sourceTree = "<group>"; };
 		FE31A9D1283E2AAA00E7D4B3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		FE31A9D3283E2AAB00E7D4B3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -60,7 +60,7 @@
 				FE31A9D3283E2AAB00E7D4B3 /* Assets.xcassets */,
 				FE31A9D5283E2AAB00E7D4B3 /* Preview Content */,
 			);
-			path = "Devvy";
+			path = Devvy;
 			sourceTree = "<group>";
 		};
 		FE31A9D5283E2AAB00E7D4B3 /* Preview Content */ = {
@@ -86,11 +86,11 @@
 			);
 			dependencies = (
 			);
-			name = "Devvy";
+			name = Devvy;
 			packageProductDependencies = (
 				FEB197F1283E2B05008D304A /* BetterSafariView */,
 			);
-			productName = "Devvy";
+			productName = Devvy;
 			productReference = FE31A9CC283E2AAA00E7D4B3 /* Devvy.app */;
 			productType = "com.apple.product-type.application";
 		};
@@ -102,7 +102,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1330;
-				LastUpgradeCheck = 2720;
+				LastUpgradeCheck = 2730;
 				TargetAttributes = {
 					FE31A9CB283E2AAA00E7D4B3 = {
 						CreatedOnToolsVersion = 13.3.1;
@@ -159,6 +159,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
@@ -222,6 +223,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
@@ -280,7 +282,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "Devvy/Devvy.entitlements";
+				CODE_SIGN_ENTITLEMENTS = Devvy/Devvy.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_ASSET_PATHS = "\"Devvy/Preview Content\"";
@@ -299,7 +301,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.nsdevaraj;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.utmapp.UTM-SE.GYB67KYAAB";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -313,7 +315,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "Devvy/Devvy.entitlements";
+				CODE_SIGN_ENTITLEMENTS = Devvy/Devvy.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_ASSET_PATHS = "\"Devvy/Preview Content\"";
@@ -332,7 +334,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.nsdevaraj;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.utmapp.UTM-SE.GYB67KYAAB";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;

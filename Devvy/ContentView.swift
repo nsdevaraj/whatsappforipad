@@ -10,8 +10,12 @@ struct ContentView: View {
     @State private var pageBackgroundColor = Color(.systemBackground)
     @StateObject private var consoleStore = WebConsoleStore()
 
+    private var isDevvySite: Bool {
+        websiteURL.host?.lowercased() == "app.thedevvy.com"
+    }
+
     var body: some View {
-        ZStack(alignment: .bottomTrailing) {
+        ZStack(alignment: .topTrailing) {
             pageBackgroundColor
                 .ignoresSafeArea()
 
@@ -23,21 +27,23 @@ struct ContentView: View {
             .ignoresSafeArea(.container, edges: .bottom)
 
             HStack(spacing: 10) {
-                Button {
-                    presentingDevTools = true
-                } label: {
-                    Image(systemName: "chevron.left.forwardslash.chevron.right")
-                        .font(.subheadline.weight(.semibold))
-                        .foregroundColor(.primary)
-                        .frame(width: 44, height: 44)
-                        .background(.ultraThinMaterial, in: Circle())
-                        .overlay(
-                            Circle()
-                                .strokeBorder(Color.primary.opacity(0.15), lineWidth: 0.5)
-                        )
-                        .shadow(color: .black.opacity(0.2), radius: 6, x: 0, y: 3)
+                if !isDevvySite {
+                    Button {
+                        presentingDevTools = true
+                    } label: {
+                        Image(systemName: "chevron.left.forwardslash.chevron.right")
+                            .font(.subheadline.weight(.semibold))
+                            .foregroundColor(.primary)
+                            .frame(width: 44, height: 44)
+                            .background(.ultraThinMaterial, in: Circle())
+                            .overlay(
+                                Circle()
+                                    .strokeBorder(Color.primary.opacity(0.15), lineWidth: 0.5)
+                            )
+                            .shadow(color: .black.opacity(0.2), radius: 6, x: 0, y: 3)
+                    }
+                    .accessibilityLabel("Developer Tools")
                 }
-                .accessibilityLabel("Developer Tools")
 
                 Button {
                     urlInput = websiteURL.absoluteString
@@ -57,8 +63,8 @@ struct ContentView: View {
                 }
                 .accessibilityLabel("Change URL")
             }
-            .padding(.trailing, 16)
-            .padding(.bottom, 16)
+            .padding(.trailing, 20)
+            .padding(.top, 16)
         }
         .sheet(isPresented: $presentingDevTools) {
             DevToolsSheet(consoleStore: consoleStore)
