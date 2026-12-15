@@ -2,7 +2,7 @@ import SwiftUI
 import WebKit
 
 struct ContentView: View {
-    @State private var websiteURL = URL(string: "https://web.whatsapp.com/")!
+    @State private var websiteURL = URL(string: "https://app.thedevvy.com/")!
     @State private var presentingURLEditor = false
     @State private var presentingDevTools = false
     @State private var urlInput = ""
@@ -67,7 +67,7 @@ struct ContentView: View {
             NavigationView {
                 Form {
                     Section {
-                        TextField("https://web.whatsapp.com/", text: $urlInput)
+                        TextField("https://app.thedevvy.com/", text: $urlInput)
                             .keyboardType(.URL)
                             .textInputAutocapitalization(.never)
                             .autocorrectionDisabled()
@@ -453,9 +453,9 @@ private struct WebView: UIViewRepresentable {
     }
 
     private func load(_ url: URL, in webView: WKWebView, coordinator: Coordinator) {
-        let isWhatsAppWeb = url.host?.lowercased() == "web.whatsapp.com"
-        webView.customUserAgent = isWhatsAppWeb ? Self.desktopSafariUserAgent : nil
-        webView.configuration.defaultWebpagePreferences.preferredContentMode = isWhatsAppWeb ? .desktop : .recommended
+        let isDevvyHost = url.host?.lowercased() == "app.thedevvy.com"
+        webView.customUserAgent = isDevvyHost ? Self.desktopSafariUserAgent : nil
+        webView.configuration.defaultWebpagePreferences.preferredContentMode = isDevvyHost ? .desktop : .recommended
         coordinator.lastLoadedURL = url
         webView.load(URLRequest(url: url))
     }

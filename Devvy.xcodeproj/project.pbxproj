@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		FE31A9D0283E2AAA00E7D4B3 /* Whatsapp_for_iPadApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE31A9CF283E2AAA00E7D4B3 /* Whatsapp_for_iPadApp.swift */; };
+		FE31A9D0283E2AAA00E7D4B3 /* DevvyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE31A9CF283E2AAA00E7D4B3 /* DevvyApp.swift */; };
 		FE31A9D2283E2AAA00E7D4B3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE31A9D1283E2AAA00E7D4B3 /* ContentView.swift */; };
 		FE31A9D4283E2AAB00E7D4B3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FE31A9D3283E2AAB00E7D4B3 /* Assets.xcassets */; };
 		FE31A9D7283E2AAB00E7D4B3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FE31A9D6283E2AAB00E7D4B3 /* Preview Assets.xcassets */; };
@@ -15,9 +15,9 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		84D67F71285B3199004DC035 /* Whatsapp for iPad.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Whatsapp for iPad.entitlements"; sourceTree = "<group>"; };
-		FE31A9CC283E2AAA00E7D4B3 /* Whatsapp for iPad.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Whatsapp for iPad.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		FE31A9CF283E2AAA00E7D4B3 /* Whatsapp_for_iPadApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Whatsapp_for_iPadApp.swift; sourceTree = "<group>"; };
+		84D67F71285B3199004DC035 /* Devvy.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Devvy.entitlements"; sourceTree = "<group>"; };
+		FE31A9CC283E2AAA00E7D4B3 /* Devvy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Devvy.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE31A9CF283E2AAA00E7D4B3 /* DevvyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevvyApp.swift; sourceTree = "<group>"; };
 		FE31A9D1283E2AAA00E7D4B3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		FE31A9D3283E2AAB00E7D4B3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		FE31A9D6283E2AAB00E7D4B3 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
@@ -38,7 +38,7 @@
 		FE31A9C3283E2AAA00E7D4B3 = {
 			isa = PBXGroup;
 			children = (
-				FE31A9CE283E2AAA00E7D4B3 /* Whatsapp for iPad */,
+				FE31A9CE283E2AAA00E7D4B3 /* Devvy */,
 				FE31A9CD283E2AAA00E7D4B3 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -46,21 +46,21 @@
 		FE31A9CD283E2AAA00E7D4B3 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				FE31A9CC283E2AAA00E7D4B3 /* Whatsapp for iPad.app */,
+				FE31A9CC283E2AAA00E7D4B3 /* Devvy.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		FE31A9CE283E2AAA00E7D4B3 /* Whatsapp for iPad */ = {
+		FE31A9CE283E2AAA00E7D4B3 /* Devvy */ = {
 			isa = PBXGroup;
 			children = (
-				84D67F71285B3199004DC035 /* Whatsapp for iPad.entitlements */,
-				FE31A9CF283E2AAA00E7D4B3 /* Whatsapp_for_iPadApp.swift */,
+				84D67F71285B3199004DC035 /* Devvy.entitlements */,
+				FE31A9CF283E2AAA00E7D4B3 /* DevvyApp.swift */,
 				FE31A9D1283E2AAA00E7D4B3 /* ContentView.swift */,
 				FE31A9D3283E2AAB00E7D4B3 /* Assets.xcassets */,
 				FE31A9D5283E2AAB00E7D4B3 /* Preview Content */,
 			);
-			path = "Whatsapp for iPad";
+			path = "Devvy";
 			sourceTree = "<group>";
 		};
 		FE31A9D5283E2AAB00E7D4B3 /* Preview Content */ = {
@@ -74,9 +74,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		FE31A9CB283E2AAA00E7D4B3 /* Whatsapp for iPad */ = {
+		FE31A9CB283E2AAA00E7D4B3 /* Devvy */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = FE31A9DA283E2AAB00E7D4B3 /* Build configuration list for PBXNativeTarget "Whatsapp for iPad" */;
+			buildConfigurationList = FE31A9DA283E2AAB00E7D4B3 /* Build configuration list for PBXNativeTarget "Devvy" */;
 			buildPhases = (
 				FE31A9C8283E2AAA00E7D4B3 /* Sources */,
 				FE31A9C9283E2AAA00E7D4B3 /* Frameworks */,
@@ -86,12 +86,12 @@
 			);
 			dependencies = (
 			);
-			name = "Whatsapp for iPad";
+			name = "Devvy";
 			packageProductDependencies = (
 				FEB197F1283E2B05008D304A /* BetterSafariView */,
 			);
-			productName = "Whatsapp for iPad";
-			productReference = FE31A9CC283E2AAA00E7D4B3 /* Whatsapp for iPad.app */;
+			productName = "Devvy";
+			productReference = FE31A9CC283E2AAA00E7D4B3 /* Devvy.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -109,7 +109,7 @@
 					};
 				};
 			};
-			buildConfigurationList = FE31A9C7283E2AAA00E7D4B3 /* Build configuration list for PBXProject "Whatsapp for iPad" */;
+			buildConfigurationList = FE31A9C7283E2AAA00E7D4B3 /* Build configuration list for PBXProject "Devvy" */;
 			compatibilityVersion = "Xcode 13.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -125,7 +125,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				FE31A9CB283E2AAA00E7D4B3 /* Whatsapp for iPad */,
+				FE31A9CB283E2AAA00E7D4B3 /* Devvy */,
 			);
 		};
 /* End PBXProject section */
@@ -148,7 +148,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				FE31A9D2283E2AAA00E7D4B3 /* ContentView.swift in Sources */,
-				FE31A9D0283E2AAA00E7D4B3 /* Whatsapp_for_iPadApp.swift in Sources */,
+				FE31A9D0283E2AAA00E7D4B3 /* DevvyApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -280,13 +280,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "Whatsapp for iPad/Whatsapp for iPad.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Devvy/Devvy.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 3;
-				DEVELOPMENT_ASSET_PATHS = "\"Whatsapp for iPad/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"Devvy/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Whatsappad;
+				INFOPLIST_KEY_CFBundleDisplayName = Devvy;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -313,13 +313,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "Whatsapp for iPad/Whatsapp for iPad.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Devvy/Devvy.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 3;
-				DEVELOPMENT_ASSET_PATHS = "\"Whatsapp for iPad/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"Devvy/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Whatsappad;
+				INFOPLIST_KEY_CFBundleDisplayName = Devvy;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -344,7 +344,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		FE31A9C7283E2AAA00E7D4B3 /* Build configuration list for PBXProject "Whatsapp for iPad" */ = {
+		FE31A9C7283E2AAA00E7D4B3 /* Build configuration list for PBXProject "Devvy" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				FE31A9D8283E2AAB00E7D4B3 /* Debug */,
@@ -353,7 +353,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		FE31A9DA283E2AAB00E7D4B3 /* Build configuration list for PBXNativeTarget "Whatsapp for iPad" */ = {
+		FE31A9DA283E2AAB00E7D4B3 /* Build configuration list for PBXNativeTarget "Devvy" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				FE31A9DB283E2AAB00E7D4B3 /* Debug */,
