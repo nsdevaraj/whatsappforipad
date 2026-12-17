@@ -360,9 +360,6 @@ private struct WebView: UIViewRepresentable {
 
     private static let consoleHandlerName = "consoleLog"
 
-    private static let desktopSafariUserAgent =
-        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"
-
     private static let consoleCaptureScript = """
     (function() {
         if (window.__devToolsConsoleHooked) return;
@@ -459,9 +456,6 @@ private struct WebView: UIViewRepresentable {
     }
 
     private func load(_ url: URL, in webView: WKWebView, coordinator: Coordinator) {
-        let isDevvyHost = url.host?.lowercased() == "app.thedevvy.com"
-        webView.customUserAgent = isDevvyHost ? Self.desktopSafariUserAgent : nil
-        webView.configuration.defaultWebpagePreferences.preferredContentMode = isDevvyHost ? .desktop : .recommended
         coordinator.lastLoadedURL = url
         webView.load(URLRequest(url: url))
     }
